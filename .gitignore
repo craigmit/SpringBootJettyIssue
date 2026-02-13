@@ -1,0 +1,11 @@
+/.idea/
+/test-client/target/
+/test-server/target/
+/test-shared/target/
+/target/
+/test.iml
+
+# Eclipse-specific files
+.classpath
+.project
+.settings/
